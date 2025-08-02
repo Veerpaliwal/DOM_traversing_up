@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1" cellspacing="0">
+      <thead>
+        <tr>
+           <th>country</th>
+           <th>state</th>
+           <th>city</th>
+           <th>action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+            <td>india</td>
+            <td>mp</td>
+            <td>neemuch </td>
+            <td>
+                <button>veiw</button>
+                <button>save</button>
+                <button onclick="deleteMyRow(this)">delete</button>
+            </td>
+        </tr>
+      </tbody>
+        <tbody>
+        <tr>
+            <td>india</td>
+            <td>mp</td>
+            <td>neemuch </td>
+            <td>
+                <button>veiw</button>
+                <button>save</button>
+                <button onclick="deleteMyRow(this)">delete</button>
+            </td>
+        </tr>
+      </tbody>
+    </table>
+    <script>
+        // function define
+         function deleteMyRow (element){
+            console.log(element.closest('tr'));
+            
+         }
+
+        // function calling
+    </script>
+</body>
+</html>
